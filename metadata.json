@@ -1,0 +1,6 @@
+{
+  "name": "Campus Lost & Found",
+  "description": "Report, search, match, and recover lost and found campus items powered by Google Sheets and Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
